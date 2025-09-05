@@ -14,7 +14,7 @@ coverY: 0
 
 To build the node with Cabal, follow the official documentation:
 
-{% embed url="https://github.com/input-output-hk/cardano-node-wiki/blob/main/docs/getting-started/install.md" %}
+{% embed url="https://github.com/input-output-hk/cardano-node-wiki/blob/main/docs/getting-started/building-the-node-on-windows.md" %}
 
 To build the node with Nix, follow this documentation:
 
